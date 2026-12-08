@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reaction Arena | Soy Henry</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="contenedor">
+        <article class="panel">
+
+            <span class="etiqueta">SOY HENRY · FSM1L5</span>
+
+            <h1>REACTION ARENA</h1>
+
+            <p class="descripcion">
+                Un contador interactivo inspirado en
+                los efectos de daño y recuperación
+                de los videojuegos.
+            </p>
+
+            <h2>¿Te gustó el contenido?</h2>
+
+            <div class="reacciones">
+
+                <button id="likeBtn" type="button">
+                    <span aria-hidden="true">👍</span>
+                    Me gusta
+                </button>
+
+                <div class="marcador">
+                    <span class="marcador-titulo">REACCIONES</span>
+                    <output id="counter" aria-live="polite">0</output>
+                </div>
+
+                <button id="dislikeBtn" type="button">
+                    <span aria-hidden="true">👎</span>
+                    No me gusta
+                </button>
+
+            </div>
+
+            <p id="estado" role="status">
+                Esperando tu reacción...
+            </p>
+
+            <p class="pie">
+                JAVASCRIPT · DOM · EVENTOS · CSS
+            </p>
+
+        </article>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
