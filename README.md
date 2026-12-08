@@ -6,6 +6,10 @@ Proyecto académico desarrollado durante el bootcamp Full Stack de **Soy Henry**
 
 Reaction Arena es una aplicación web interactiva que permite registrar reacciones positivas y negativas mediante un contador dinámico, acompañadas de efectos visuales inspirados en las mecánicas de daño y recuperación de videojuegos.
 
+## 🌐 Demo en vivo
+
+[🎮 Jugar Reaction Arena](https://ozkr464-beep.github.io/henry-fsm1-l5-reaction-arena/)
+
 ## 🚀 Funcionalidades
 
 - Botón 👍 para incrementar el contador.
